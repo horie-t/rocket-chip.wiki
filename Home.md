@@ -1,13 +1,17 @@
 # Rocket Chip ソースコード解析
 
-# 読むべきパッケージ
+## 解説資料
+
+http://www-inst.eecs.berkeley.edu/~cs250/fa13/handouts/lab2-riscv.pdf
+
+## 読むべきパッケージ
 
 | フォルダ | 内容 |
 ----|----
 | src/main/scala/rocket/ | CPUのコア実装 |
 | src/main/scala/tile/  | CPUのインターフェイス的な定義はここ | 
 
-# Rocket Chip core 
+## Rocket Chip core 
 
 src/main/scala/rocket/
 
@@ -45,7 +49,7 @@ src/main/scala/rocket/
 | TLB.scala                 | Translation Lookaside Buffer                          |   |
 | TLBPermissions.scala      |                                                       |   |
 
-# Tile
+## Tile
 
 CPUを外部と繋げる部分。Rocket coreのインターフェイスもここで定義
 
