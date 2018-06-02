@@ -27,7 +27,7 @@ src/main/scala/rocket/
 | DCache.scala              | データメモリ用キャッシュ                              |   |
 | Decode.scala              | 命令デコード?                                         |   |
 | Events.scala              | ???                                                   |   |
-| Frontend.scala            | ??                                                    |   |
+| Frontend.scala            | プログラム・カウンタ、命令のフェッチ処理 　                  | 2 |
 | HellaCache.scala          | ?                                                     |   |
 | HellaCacheArbiter.scala   |                                                       |   |
 | IBuf.scala                | ??                                                    |   |
