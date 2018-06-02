@@ -1,5 +1,10 @@
 # Rocket Chip ソースコード解析
 
+# 読むべきパッケージ
+
+| src/main/scala/rocket/ | CPUのコア実装 |
+| src/main/scala/tile/  | CPUのインターフェイス的な定義はここ | 
+
 # Rocket Chip core 
 
 src/main/scala/rocket/
@@ -37,3 +42,9 @@ src/main/scala/rocket/
 | SimpleHellaCacheIF.scala  | ?                                                     |   |
 | TLB.scala                 | Translation Lookaside Buffer                          |   |
 | TLBPermissions.scala      |                                                       |   |
+
+# Tile
+
+CPUを外部と繋げる部分。Rocket coreのインターフェイスもここで定義
+
+src/main/scala/tile/
