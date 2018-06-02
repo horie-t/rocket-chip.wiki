@@ -2,6 +2,8 @@
 
 # 読むべきパッケージ
 
+| フォルダ | 内容 |
+----|----
 | src/main/scala/rocket/ | CPUのコア実装 |
 | src/main/scala/tile/  | CPUのインターフェイス的な定義はここ | 
 
