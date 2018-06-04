@@ -36,7 +36,7 @@ src/main/scala/rocket/
 | HellaCacheArbiter.scala   |                                                       |   |
 | IBuf.scala                | ??                                                    |   |
 | ICache.scala              | 命令メモリ用キャッシュ                                |   |
-| IDecode.scala             | 命令デコーダ                                          |   |
+| IDecode.scala             | 命令のビットパターンと内部表現の対応表定義               |   |
 | Instructions.scala        | 命令のビットパターン。Control Status Register関連定数 |   |
 | Multiplier.scala          | 乗算器(パイプライン版と分かれている)                  |   |
 | NBDcache.scala            | Non Blocking データキャッシュ?                        |   |
