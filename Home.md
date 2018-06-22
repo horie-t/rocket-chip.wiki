@@ -6,7 +6,7 @@ http://www-inst.eecs.berkeley.edu/~cs250/fa13/handouts/lab2-riscv.pdf
 
 ## パッケージ構成
 
-構成については、[README](https://github.com/horie-t/rocket-chip/blob/master/README.md)を参照。
+構成については、[README](https://github.com/horie-t/rocket-chip#scala%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)を参照。
 
 ## 読むべきパッケージ
 
